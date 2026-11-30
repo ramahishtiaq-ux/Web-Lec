@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript DOM Practice</title>
+</head>
+
+<body>
+
+    <h1>JavaScript DOM Example</h1>
+
+    <h2>Learning DOM Methods</h2>
+
+    <p id="demo">This is old text.</p>
+
+    <p id="para">Welcome to my website.</p>
+
+    <button onclick="changeText()">Change Text</button>
+
+    <script>
+
+        const myPara = document.getElementById("demo");
+
+        myPara.innerHTML = "Hello World!";
+
+        const secondPara = document.getElementById("para");
+
+        secondPara.textContent = "Learning JavaScript DOM!";
+
+        function changeText() {
+
+            const heading = document.getElementById("demo");
+
+            heading.innerHTML = "<b>Welcome Ramah!</b>";
+
+        }
+
+    </script>
+
+</body>
+</html>
